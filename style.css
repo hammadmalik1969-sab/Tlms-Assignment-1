@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+/* Remove bullets */
+.menu {
+    list-style-type: none;
+    padding: 0;
+}
+
+/* List items styling */
+.menu li {
+    background: white;
+    margin: 10px 0;
+    padding: 15px;
+    font-size: 18px;
+    color: black; /* Item name black */
+    display: flex;
+    justify-content: space-between;
+    border-radius: 8px;
+}
+
+/* Price styling */
+.price {
+    color: red;
+    font-weight: bold;
+}
